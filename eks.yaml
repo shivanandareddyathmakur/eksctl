@@ -8,6 +8,6 @@ metadata:
 managedNodeGroups:
   - name: roboshop-dev
     instanceTypes: ["t3.small","m5.large","t3.medium","c5.large"]
-    minSize: 2
-    desiredCapacity: 2 #if you didn't mention - default is 3
+    minSize: 3
+    desiredCapacity: 3 #if you didn't mention - default is 3
     spot: true 
